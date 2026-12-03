@@ -23,25 +23,19 @@
       {
         "fecha": "2026-12-03",
         "hora_inicio": 15,
-        "hora_fin": 23,
+        "hora_fin": 22,
         "impacto_llamadas_adicionales": 0
       },
       {
         "fecha": "2026-12-04",
         "hora_inicio": 9,
-        "hora_fin": 10,
+        "hora_fin": 11,
         "impacto_llamadas_adicionales": 0
       },
       {
         "fecha": "2026-12-04",
         "hora_inicio": 15,
         "hora_fin": 20,
-        "impacto_llamadas_adicionales": 0
-      },
-      {
-        "fecha": "2026-12-07",
-        "hora_inicio": 21,
-        "hora_fin": 21,
         "impacto_llamadas_adicionales": 0
       }
     ]
