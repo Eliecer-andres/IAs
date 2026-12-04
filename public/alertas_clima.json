@@ -3,30 +3,6 @@
     "comuna": "Villarrica",
     "rango_alertas": [
       {
-        "fecha": "2026-12-02",
-        "hora_inicio": 16,
-        "hora_fin": 23,
-        "impacto_llamadas_adicionales": 0
-      },
-      {
-        "fecha": "2026-12-03",
-        "hora_inicio": 0,
-        "hora_fin": 2,
-        "impacto_llamadas_adicionales": 0
-      },
-      {
-        "fecha": "2026-12-03",
-        "hora_inicio": 8,
-        "hora_fin": 9,
-        "impacto_llamadas_adicionales": 0
-      },
-      {
-        "fecha": "2026-12-03",
-        "hora_inicio": 15,
-        "hora_fin": 22,
-        "impacto_llamadas_adicionales": 0
-      },
-      {
         "fecha": "2026-12-04",
         "hora_inicio": 9,
         "hora_fin": 11,
@@ -35,7 +11,13 @@
       {
         "fecha": "2026-12-04",
         "hora_inicio": 15,
-        "hora_fin": 20,
+        "hora_fin": 21,
+        "impacto_llamadas_adicionales": 0
+      },
+      {
+        "fecha": "2026-12-09",
+        "hora_inicio": 21,
+        "hora_fin": 21,
         "impacto_llamadas_adicionales": 0
       }
     ]
