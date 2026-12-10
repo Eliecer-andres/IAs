@@ -1,22 +1,11 @@
 [
   {
-    "comuna": "San Rosendo",
+    "comuna": "Carahue",
     "rango_alertas": [
       {
-        "fecha": "2026-12-12",
-        "hora_inicio": 9,
-        "hora_fin": 9,
-        "impacto_llamadas_adicionales": 0
-      }
-    ]
-  },
-  {
-    "comuna": "Valdivia",
-    "rango_alertas": [
-      {
-        "fecha": "2026-12-12",
-        "hora_inicio": 11,
-        "hora_fin": 11,
+        "fecha": "2026-12-13",
+        "hora_inicio": 0,
+        "hora_fin": 0,
         "impacto_llamadas_adicionales": 0
       }
     ]
@@ -26,8 +15,20 @@
     "rango_alertas": [
       {
         "fecha": "2026-12-16",
-        "hora_inicio": 19,
+        "hora_inicio": 22,
         "hora_fin": 23,
+        "impacto_llamadas_adicionales": 0
+      },
+      {
+        "fecha": "2026-12-17",
+        "hora_inicio": 0,
+        "hora_fin": 4,
+        "impacto_llamadas_adicionales": 0
+      },
+      {
+        "fecha": "2026-12-17",
+        "hora_inicio": 8,
+        "hora_fin": 8,
         "impacto_llamadas_adicionales": 0
       }
     ]
@@ -62,10 +63,6 @@
   },
   {
     "comuna": "Calbuco",
-    "rango_alertas": []
-  },
-  {
-    "comuna": "Carahue",
     "rango_alertas": []
   },
   {
@@ -433,6 +430,10 @@
     "rango_alertas": []
   },
   {
+    "comuna": "San Rosendo",
+    "rango_alertas": []
+  },
+  {
     "comuna": "Santa Barbara",
     "rango_alertas": []
   },
@@ -466,6 +467,10 @@
   },
   {
     "comuna": "Tucapel",
+    "rango_alertas": []
+  },
+  {
+    "comuna": "Valdivia",
     "rango_alertas": []
   },
   {
