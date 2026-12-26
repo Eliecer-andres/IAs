@@ -1,16 +1,5 @@
 [
   {
-    "comuna": "San Rosendo",
-    "rango_alertas": [
-      {
-        "fecha": "2026-12-25",
-        "hora_inicio": 9,
-        "hora_fin": 9,
-        "impacto_llamadas_adicionales": 0
-      }
-    ]
-  },
-  {
     "comuna": "Villarrica",
     "rango_alertas": [
       {
@@ -33,12 +22,18 @@
       },
       {
         "fecha": "2026-12-31",
-        "hora_inicio": 18,
-        "hora_fin": 18,
+        "hora_inicio": 17,
+        "hora_fin": 20,
         "impacto_llamadas_adicionales": 0
       },
       {
         "fecha": "2027-01-01",
+        "hora_inicio": 16,
+        "hora_fin": 22,
+        "impacto_llamadas_adicionales": 0
+      },
+      {
+        "fecha": "2027-01-02",
         "hora_inicio": 17,
         "hora_fin": 21,
         "impacto_llamadas_adicionales": 0
@@ -443,6 +438,10 @@
   },
   {
     "comuna": "San Pablo",
+    "rango_alertas": []
+  },
+  {
+    "comuna": "San Rosendo",
     "rango_alertas": []
   },
   {
